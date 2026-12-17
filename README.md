@@ -24,9 +24,3 @@ Built as a solution for the [roadmap.sh Server Performance Stats](https://roadma
 - Any Linux distribution (Ubuntu, Debian, CentOS, RHEL, Amazon Linux, etc.)
 - Standard CLI utilities: `bash`, `top`, `free`, `df`, `ps`, `awk`, `grep`, `who`, `uptime`
 
-## Usage
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
